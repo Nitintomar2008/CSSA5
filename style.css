@@ -1,0 +1,186 @@
+body{
+    background-image: url(./2.avif);
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    color: green;
+    text-decoration: underline;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.card{
+    height: 100px;
+    width: 100px;
+    border: 2px ;
+    border-radius: 15px;
+    background-color:#4682A9;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;
+     transform: rotate(90deg);
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.main-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.card1{
+    height: 100px;
+    width: 100px;
+    border: 2px ;
+    border-radius: 15px;
+    background-color:#FF894F;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;
+      transform: skewX(20deg);
+    animation-name: transform1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes transform1{
+    0%{
+        transform: skewX(20deg);
+    }
+    50%{
+        transform: skewX(-20deg);
+    }
+    100%{
+        transform: skewX(20deg);
+    }
+}
+.main2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.card2{
+    height: 100px;
+    width: 100px;
+    border: 2px;
+    border-radius: 15px;
+    background-color: #A3DC9A;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;
+    transform: skewY(30deg);
+    animation-name: skewY;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes skewY{
+    0%{
+        transform: skewY(30deg);
+    }
+    50%{
+        transform: skewY(-30deg);
+    }
+    100%{
+        transform: skewY(30deg);
+    }
+}
+    .main3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.card3{
+    height: 100px;
+    width: 100px;
+    border: 2px;
+    border-radius: 15px;
+    background-color: #0A400C;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;
+   animation-name: scale1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    border: 1px solid rgb(22, 93, 46);
+}
+@keyframes scale1{
+    0%{
+        transform:scaleX(1.0);
+    }
+    50%{
+        transform: scaleX(0.5);
+    }
+    100%{
+        transform: scaleX(1.0);
+    }
+}
+.card4{
+    height: 100px;
+    width: 100px;
+    border: 2px;
+    border-radius: 15px;
+    background-color: #D6D85D;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;animation-name: scale2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    border: 1px solid rgb(22, 50, 22);
+}
+@keyframes scale2{
+    0%{
+        transform:scaleY(1.0);
+    }
+    50%{
+        transform: scaleY(0.5);
+    }
+    100%{
+        transform: scaleY(1.0);
+    }
+}
+.card5{
+    height: 100px;
+    width: 100px;
+    border: 2px;
+    border-radius: 15px;
+    background-color: #FF90BB;
+    margin-top: 30px;
+    margin-left: 200px;
+    margin-right: 200px;
+   animation-name: rot;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes rot{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+button{
+    height: 50px;
+    width: 80px;
+    background-color: #A3DC9A;
+    border-radius: 10px;
+    text-align: center;
+    margin: 50px;
+    align-items: center;
+    font-size: 17px;
+}
